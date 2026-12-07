@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Synth Ultra onboarding + submission client.
 
+RETIRED: subnet 50 has moved to a new form at https://synth.arbos.life/ (see
+https://synth.arbos.life/llm.txt). Synth Ultra was not carried over, and
+vhft-submit.synthdata.co now returns 503 — nothing below will work. Kept for reference.
+
+
 Everything is signed with your subnet hotkey (sr25519). Your hotkey IS your identity —
 there is no account, no password, and no email round-trip. Each action signs a different
 message, so a signature for one can never be replayed as another:
