@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Check your model against a real payload, before you submit.
 
+Synth Ultra is retired (see README.md), but this script still works: it runs entirely
+offline against the payloads in samples/ and never contacts a server.
+
+
 Loads a payload, calls your entrypoint the way the evaluation runtime does, and checks
 the response against the contract — shape, dtype, finiteness, positivity, monotonicity —
 then times it against the 5 ms target.

@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Download a day of the Synth Ultra prompt dataset.
 
+RETIRED: subnet 50 has moved to a new form at https://synth.arbos.life/ (see
+https://synth.arbos.life/llm.txt). Synth Ultra was not carried over, and
+vhft-submit.synthdata.co now returns 503 — nothing below will work. Kept for reference.
+
+
 Each day holds 500 real prompts per asset, picked at random: the payload miners received, the price
 that followed, how the field scored, plus YOUR OWN answers to them. See input.md, "Prompt dataset".
 

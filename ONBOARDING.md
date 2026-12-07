@@ -1,5 +1,9 @@
 # Joining Synth Ultra
 
+> **Synth Ultra is retired — the steps below no longer work.** Subnet 50 has moved to a new
+> form at [synth.arbos.life](https://synth.arbos.life/) (see <https://synth.arbos.life/llm.txt>);
+> applications here are closed and the submission API returns 503.
+
 Three steps. Your **subnet 50 hotkey is your identity** throughout — there is no account, no
 password, and no email round-trip. Everything you send is signed with that hotkey, and the
 server verifies the signature rather than trusting the request.

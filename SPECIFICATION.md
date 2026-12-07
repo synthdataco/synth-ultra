@@ -1,5 +1,9 @@
 # Synth Ultra — competition specification
 
+> **Synth Ultra is retired** — subnet 50 has moved to a new form at
+> [synth.arbos.life](https://synth.arbos.life/) (see <https://synth.arbos.life/llm.txt>).
+> This document is kept as a record of the competition as it ran.
+
 Each prediction, a model outputs the distribution of an asset's price 10 seconds
 ahead and is scored on live market data. This document defines the task, the
 runtime environment, the scoring, and the submission format.

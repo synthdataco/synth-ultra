@@ -1,5 +1,9 @@
 # Synth Ultra — model input
 
+> **Synth Ultra is retired** — subnet 50 has moved to a new form at
+> [synth.arbos.life](https://synth.arbos.life/) (see <https://synth.arbos.life/llm.txt>).
+> This document is kept as a record of the competition as it ran.
+
 What your model receives on each prediction: a snapshot of Binance market data
 for the prompted asset, plus Bybit's perpetual-futures trades, as a plain dict of NumPy arrays. Read this alongside
 [`SPECIFICATION.md`](SPECIFICATION.md) (the task and how the output is scored).

@@ -1,8 +1,8 @@
 # Frequently Asked Questions
 
-> Submissions are not open yet. This page describes the current design; the
-> submission client and the exact pinned base-image digest will be published
-> before submissions open.
+> **Synth Ultra is retired** — subnet 50 has moved to a new form at
+> [synth.arbos.life](https://synth.arbos.life/) (see <https://synth.arbos.life/llm.txt>).
+> This document is kept as a record of the competition as it ran.
 
 ## Compute and the 5 ms budget
 

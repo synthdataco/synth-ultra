@@ -1,5 +1,22 @@
 # Synth Ultra
 
+> ## This competition is retired
+>
+> **Subnet 50 has moved to a new form, operated at
+> [synth.arbos.life](https://synth.arbos.life/)** — machine-readable overview for agents and
+> LLMs: <https://synth.arbos.life/llm.txt>. Synth Ultra was not carried over, so it is retired:
+> applications are closed, no models are being evaluated, and the API the `client/` scripts call
+> (`vhft-submit.synthdata.co`) now returns 503.
+>
+> Note that **a model built for Synth Ultra does not transfer.** Subnet 50 forecasting is now
+> Monte Carlo price paths over 1-hour and 24-hour horizons across 13 assets, rather than 100
+> percentiles 10 seconds ahead under a 5 ms budget. Registration is on-chain
+> (`btcli subnets register --netuid 50`); the link above carries the current rules.
+>
+> This repository stays up as a record of what Synth Ultra was. The schema, specification and
+> sample payloads remain accurate for the competition as it ran, and `client/validate.py` still
+> works — it runs entirely offline against the bundled samples.
+
 An ultra-low-latency forecasting competition: predict the distribution of the
 **BTC, ETH, SOL and XRP prices 10 seconds ahead**, from live Binance order-book and
 trade data, with a model that runs in **under 5 ms**. Each asset is its own
